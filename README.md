@@ -1,6 +1,7 @@
 ## Yang Mills Mass Gap proposed resolution (Historical public commits)
 
 Yang–Mills Mass Gap Resolution, Version 12.01.2026 (V13.1),
+https://github.com/toandreyras/Yang-Mills-Mass-Gap-proposed-resolution/wiki/Yang–Mills-Mass-Gap-Resolution
 
 Vlasov Yang–Mills Mass Gap Resolution (Master System), Version 11.30.2026 (V9.1),
 https://github.com/toandreyras/Yang-Mills-Mass-Gap-Proof/wiki/Yang–Mills-Mass-Gap-Proposed-Resolution
